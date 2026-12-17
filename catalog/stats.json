@@ -1,10 +1,10 @@
 {
-  "generated": "2026-12-17T13:14:21.242Z",
+  "generated": "2026-12-17T22:09:33.599Z",
   "kanalen": 11532,
   "getest": 11532,
-  "gezond": 8565,
-  "dood": 2967,
-  "faaldeDezeRun": 3135,
+  "gezond": 8689,
+  "dood": 2843,
+  "faaldeDezeRun": 3036,
   "nieuw": 0,
   "perCategorie": {
     "mipais": 22,
