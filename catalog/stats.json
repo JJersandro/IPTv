@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T05:19:22.531Z",
+  "generated": "2026-12-19T12:18:20.930Z",
   "kanalen": 11543,
   "getest": 11543,
-  "gezond": 8618,
-  "dood": 2925,
-  "faaldeDezeRun": 3138,
-  "nieuw": 91,
+  "gezond": 8583,
+  "dood": 2960,
+  "faaldeDezeRun": 3131,
+  "nieuw": 0,
   "perCategorie": {
     "mipais": 22,
     "anime": 17,
