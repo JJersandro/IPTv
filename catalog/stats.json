@@ -1,26 +1,26 @@
 {
-  "generated": "2026-12-25T06:10:45.190Z",
-  "kanalen": 11478,
-  "getest": 11478,
-  "gezond": 8702,
-  "dood": 2776,
-  "faaldeDezeRun": 2993,
-  "nieuw": 15,
+  "generated": "2026-12-25T13:55:30.267Z",
+  "kanalen": 11484,
+  "getest": 11484,
+  "gezond": 8689,
+  "dood": 2795,
+  "faaldeDezeRun": 2979,
+  "nieuw": 8,
   "perCategorie": {
     "mipais": 21,
     "anime": 16,
     "football": 6,
     "sport": 626,
     "nieuws": 1196,
-    "films": 796,
+    "films": 797,
     "series": 769,
     "kids": 610,
     "muziek": 1011,
     "docu": 773,
-    "lifestyle": 293,
+    "lifestyle": 295,
     "religie": 848,
-    "overheid": 221,
+    "overheid": 222,
     "shop": 78,
-    "algemeen": 4774
+    "algemeen": 4776
   }
 }
