@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-24T22:59:14.123Z",
-  "kanalen": 11465,
-  "getest": 11465,
-  "gezond": 8837,
-  "dood": 2628,
-  "faaldeDezeRun": 2988,
-  "nieuw": 111,
+  "generated": "2026-12-25T06:10:45.190Z",
+  "kanalen": 11478,
+  "getest": 11478,
+  "gezond": 8702,
+  "dood": 2776,
+  "faaldeDezeRun": 2993,
+  "nieuw": 15,
   "perCategorie": {
     "mipais": 21,
     "anime": 16,
@@ -14,13 +14,13 @@
     "nieuws": 1196,
     "films": 796,
     "series": 769,
-    "kids": 603,
-    "muziek": 1009,
-    "docu": 772,
+    "kids": 610,
+    "muziek": 1011,
+    "docu": 773,
     "lifestyle": 293,
-    "religie": 847,
+    "religie": 848,
     "overheid": 221,
     "shop": 78,
-    "algemeen": 4771
+    "algemeen": 4774
   }
 }
